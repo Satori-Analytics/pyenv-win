@@ -7427,6 +7427,16 @@
 	</version>
 	<version x64="false" webInstall="false" msi="false">
 		<code>3.14-win32</code>
+		<file>python-3.14.11-aarch64-linux-android.tar.gz.sig..&gt;</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-aarch64-linux-android.tar.gz.sigstore</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.14-win32</code>
+		<file>python-3.14.11-x86_64-linux-android.tar.gz.sigs..&gt;</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-x86_64-linux-android.tar.gz.sigstore</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.14-win32</code>
 		<file>python-3.14.2-aarch64-linux-android.tar.gz.sigs..&gt;</file>
 		<URL>https://www.python.org/ftp/python/3.14.2/python-3.14.2-aarch64-linux-android.tar.gz.sigstore</URL>
 	</version>
@@ -7804,6 +7814,36 @@
 		<code>3.14.10-win32</code>
 		<file>python-3.14.10.exe</file>
 		<URL>https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.14.11</code>
+		<file>python-3.14.11-amd64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.14.11</code>
+		<file>python-3.14.11-amd64.zip</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.zip</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.14.11-arm64</code>
+		<file>python-3.14.11-arm64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-arm64.exe</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.14.11-arm64</code>
+		<file>python-3.14.11-arm64.zip</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-arm64.zip</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.14.11-win32</code>
+		<file>python-3.14.11-win32.zip</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-win32.zip</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.14.11-win32</code>
+		<file>python-3.14.11.exe</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11.exe</URL>
 	</version>
 	<version x64="false" webInstall="false" msi="false">
 		<code>3.15-win32</code>
@@ -8450,6 +8490,11 @@
 		<file>python-3.15.2-aarch64-linux-android.tar.gz.sigs..&gt;</file>
 		<URL>https://www.python.org/ftp/python/3.15.2/python-3.15.2-aarch64-linux-android.tar.gz.sigstore</URL>
 	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.15-win32</code>
+		<file>python-3.15.3-aarch64-linux-android.tar.gz.sigs..&gt;</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-aarch64-linux-android.tar.gz.sigstore</URL>
+	</version>
 	<version x64="true" webInstall="false" msi="false">
 		<code>3.15.1</code>
 		<file>python-3.15.1-amd64.exe</file>
@@ -8509,6 +8554,36 @@
 		<code>3.15.2-win32</code>
 		<file>python-3.15.2.exe</file>
 		<URL>https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.15.3</code>
+		<file>python-3.15.3-amd64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.15.3</code>
+		<file>python-3.15.3-amd64.zip</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.zip</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.15.3-arm64</code>
+		<file>python-3.15.3-arm64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-arm64.exe</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.15.3-arm64</code>
+		<file>python-3.15.3-arm64.zip</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-arm64.zip</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.15.3-win32</code>
+		<file>python-3.15.3-win32.zip</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-win32.zip</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.15.3-win32</code>
+		<file>python-3.15.3.exe</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3.exe</URL>
 	</version>
 	<version x64="false" webInstall="false" msi="false">
 		<code>3.16-win32</code>
